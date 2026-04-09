@@ -1,0 +1,17 @@
+:root {
+  --primary-color: #6200ee;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.btn {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
